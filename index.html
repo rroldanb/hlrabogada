@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Henriette Larrère | Abogada Civil y Comercial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        secondary: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            800: '#9d174d',
+                            900: '#831843',
+                        }
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #0ea5e9;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .btn-primary {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #0ea5e9, #0284c7);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="bg-primary-700 text-white p-2 rounded-lg mr-3">
+                    <i class="fas fa-balance-scale text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-serif font-bold text-gray-900">Henriette Larrère</h1>
+                    <p class="text-xs text-gray-600">Abogada Civil y Comercial</p>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#inicio" class="nav-link text-gray-700 hover:text-primary-700 font-medium">Inicio</a>
+                <a href="#servicios" class="nav-link text-gray-700 hover:text-primary-700 font-medium">Servicios</a>
+                <a href="#experiencia" class="nav-link text-gray-700 hover:text-primary-700 font-medium">Experiencia</a>
+                <a href="#testimonios" class="nav-link text-gray-700 hover:text-primary-700 font-medium">Testimonios</a>
+                <a href="#contacto" class="nav-link text-gray-700 hover:text-primary-700 font-medium">Contacto</a>
+            </nav>
+            
+            <button class="md:hidden text-gray-700">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-bg min-h-screen flex items-center pt-16">
+        <div class="container mx-auto px-4 py-20 md:py-0">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-6">
+                    Protegiendo sus derechos con <span class="text-primary-300">experiencia</span> y <span class="text-primary-300">profesionalismo</span>
+                </h1>
+                <p class="text-xl text-gray-200 mb-10 max-w-2xl">
+                    Especialista en Derecho Civil y Comercial con más de 20 años de trayectoria como Notaria Interina. 
+                    Brindamos soluciones legales personalizadas y efectivas para sus necesidades.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contacto" class="btn-primary bg-primary-600 hover:bg-primary-700 text-white font-medium py-3 px-8 rounded-lg text-center">
+                        Solicitar Consulta
+                    </a>
+                    <a href="#servicios" class="btn-primary bg-transparent border-2 border-white text-white hover:bg-white hover:text-gray-900 font-medium py-3 px-8 rounded-lg text-center">
+                        Nuestros Servicios
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0 md:pr-12">
+                    <div class="relative">
+                        <div class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-96"></div>
+                        <div class="absolute -bottom-6 -right-6 bg-primary-600 text-white p-6 rounded-lg shadow-lg">
+                            <p class="text-3xl font-bold">20+</p>
+                            <p class="text-sm">Años de Experiencia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="section-title text-3xl font-serif font-bold text-gray-900 mb-6">Sobre Henriette Larrère</h2>
+                    <p class="text-gray-600 mb-6 text-lg">
+                        Abogada especializada en Derecho Civil y Comercial con más de 20 años de trayectoria en el ejercicio profesional. 
+                        Mi compromiso es brindar asesoramiento jurídico de alta calidad con un enfoque personalizado para cada cliente.
+                    </p>
+                    <p class="text-gray-600 mb-8 text-lg">
+                        Durante mi trayectoria en Viña del Mar, he desempeñado funciones como Notaria Interina, lo que me ha permitido adquirir una 
+                        experiencia única en la redacción y autenticación de documentos legales, así como en la gestión de procesos 
+                        notariales con la máxima precisión y diligencia.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-primary-600 mr-3"></i>
+                            <span class="font-medium">Asesoría Personalizada</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-primary-600 mr-3"></i>
+                            <span class="font-medium">Confidencialidad Garantizada</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-primary-600 mr-3"></i>
+                            <span class="font-medium">Soluciones Efectivas</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-primary-600 mr-3"></i>
+                            <span class="font-medium">Experiencia Comprobada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-3xl font-serif font-bold text-gray-900 mb-4">Nuestros Servicios</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Ofrecemos una amplia gama de servicios legales en derecho civil y comercial, 
+                    adaptados a las necesidades específicas de cada cliente.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-primary-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-file-contract text-primary-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Derecho Civil</h3>
+                    <p class="text-gray-600 mb-4">
+                        Asesoramiento en contratos civiles, responsabilidad civil, propiedad y posesión, 
+                        derecho de familia y sucesiones.
+                    </p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Contratos de compraventa
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Derecho de familia
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Sucesiones y testamentos
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-primary-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-building text-primary-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Derecho Comercial</h3>
+                    <p class="text-gray-600 mb-4">
+                        Asesoramiento en derecho mercantil, constitución de sociedades, contratos comerciales 
+                        y cumplimiento normativo.
+                    </p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Constitución de empresas
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Contratos comerciales
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Fusiones y adquisiciones
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-primary-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-stamp text-primary-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Servicios Notariales</h3>
+                    <p class="text-gray-600 mb-4">
+                        Experiencia como Notaria Interina en la redacción, autenticación y registro 
+                        de documentos legales con garantía de validez.
+                    </p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Escrituras públicas
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Poderes notariales
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Autenticación de documentos
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-primary-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-gavel text-primary-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Litigios Civiles</h3>
+                    <p class="text-gray-600 mb-4">
+                        Representación legal en procesos judiciales de derecho civil, incluyendo 
+                        reclamaciones contractuales y responsabilidad civil.
+                    </p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Reclamaciones contractuales
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Responsabilidad civil
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Procesos de ejecución
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-primary-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-handshake text-primary-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Mediación y Arbitraje</h3>
+                    <p class="text-gray-600 mb-4">
+                        Solución alternativa de conflictos mediante mediación y arbitraje, 
+                        evitando largos procesos judiciales.
+                    </p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Mediación comercial
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Arbitraje contractual
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Conciliación familiar
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card bg-white p-8 rounded-xl shadow-md border border-gray-100 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-primary-100 flex items-center justify-center mb-6">
+                        <i class="fas fa-clipboard-list text-primary-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Asesoría Legal Corporativa</h3>
+                    <p class="text-gray-600 mb-4">
+                        Asesoramiento integral para empresas en cumplimiento normativo, contratación 
+                        y prevención de riesgos legales.
+                    </p>
+                    <ul class="text-gray-600 text-sm space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Cumplimiento legal
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Contratación laboral
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chevron-right text-primary-500 mt-1 mr-2 text-xs"></i>
+                            Prevención de riesgos
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experiencia" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-3xl font-serif font-bold text-gray-900 mb-4">Experiencia y Logros</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Mi trayectoria profesional respaldada por casos exitosos y reconocimientos en el ámbito legal.
+                </p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-12 md:mb-0 md:pr-10">
+                    <div class="mb-10">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Formación Académica</h3>
+                        <div class="space-y-6">
+                            <div class="border-l-4 border-primary-500 pl-6 py-1">
+                                <h4 class="font-bold text-lg">Título de Abogada</h4>
+                                <p class="text-gray-600">Universidad Técnica Federico Santa María - 2003</p>
+                            </div>
+                            <div class="border-l-4 border-primary-500 pl-6 py-1">
+                                <h4 class="font-bold text-lg">Especialización en Derecho Civil</h4>
+                                <p class="text-gray-600">Instituto de Estudios Jurídicos de Viña del Mar - 2005</p>
+                            </div>
+                            <div class="border-l-4 border-primary-500 pl-6 py-1">
+                                <h4 class="font-bold text-lg">Diplomado en Derecho Comercial</h4>
+                                <p class="text-gray-600">Centro de Estudios Legales Universidad de Valparaíso - 2007</p>
+                            </div>
+                            <div class="border-l-4 border-primary-500 pl-6 py-1">
+                                <h4 class="font-bold text-lg">Curso de Notarios</h4>
+                                <p class="text-gray-600">Ilustre Colegio de Abogados de Viña del Mar - 2010</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Reconocimientos</h3>
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="mr-4 text-primary-600">
+                                    <i class="fas fa-award text-3xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Abogada del Año</h4>
+                                    <p class="text-gray-600">Premio otorgado por la Asociación de Abogados - 2018</p>
+                                </div>
+                            </div>
+                            <div class="flex">
+                                <div class="mr-4 text-primary-600">
+                                    <i class="fas fa-award text-3xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Excelencia en Derecho Civil</h4>
+                                    <p class="text-gray-600">Reconocimiento por la Cámara de Comercio - 2020</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-xl">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Casos Relevantes</h3>
+                        <div class="space-y-8">
+                            <div>
+                                <h4 class="font-bold text-lg text-primary-700 mb-2">Litigio Comercial Exitoso</h4>
+                                <p class="text-gray-600 mb-3">
+                                    Representación de una empresa en un conflicto contractual que resultó en una 
+                                    resolución favorable por $2.5 millones.
+                                </p>
+                                <div class="flex items-center text-sm text-gray-500">
+                                    <i class="far fa-calendar mr-2"></i>
+                                    <span>2021</span>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold text-lg text-primary-700 mb-2">Sucesión Compleja</h4>
+                                <p class="text-gray-600 mb-3">
+                                    Gestión de una sucesión testamentaria con múltiples herederos y bienes inmuebles, 
+                                    finalizada sin conflictos.
+                                </p>
+                                <div class="flex items-center text-sm text-gray-500">
+                                    <i class="far fa-calendar mr-2"></i>
+                                    <span>2020</span>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold text-lg text-primary-700 mb-2">Fusión Corporativa</h4>
+                                <p class="text-gray-600 mb-3">
+                                    Asesoramiento legal en la fusión de dos empresas del sector inmobiliario, 
+                                    con una transacción valorada en $15 millones.
+                                </p>
+                                <div class="flex items-center text-sm text-gray-500">
+                                    <i class="far fa-calendar mr-2"></i>
+                                    <span>2019</span>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="font-bold text-lg text-primary-700 mb-2">Notaría Interina</h4>
+                                <p class="text-gray-600 mb-3">
+                                    Desempeño de funciones notariales durante 18 meses, autorizando más de 500 documentos 
+                                    legales sin errores ni reclamaciones.
+                                </p>
+                                <div class="flex items-center text-sm text-gray-500">
+                                    <i class="far fa-calendar mr-2"></i>
+                                    <span>2017-2018</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-3xl font-serif font-bold text-gray-900 mb-4">Testimonios de Clientes</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Lo que dicen nuestros clientes sobre nuestro trabajo profesional y comprometido.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full bg-gray-200 border-2 border-dashed"></div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">Carlos Rodríguez</h4>
+                            <p class="text-gray-600 text-sm">Empresario</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "La Lic. González nos ayudó a estructurar nuestra empresa de manera legal y eficiente. 
+                        Su conocimiento en derecho comercial es impresionante. Recomendamos totalmente sus servicios."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full bg-gray-200 border-2 border-dashed"></div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">María Fernández</h4>
+                            <p class="text-gray-600 text-sm">Cliente Particular</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Después de un accidente, necesitaba asesoría legal urgente. La Lic. González me guió 
+                        paso a paso y logramos una compensación justa. Profesional, empática y muy eficiente."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full bg-gray-200 border-2 border-dashed"></div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-lg">Jorge Martínez</h4>
+                            <p class="text-gray-600 text-sm">Director de Inversiones</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Como notaria interina, la Lic. González demostró una precisión y profesionalismo 
+                        excepcionales. Su experiencia en procesos notariales es invaluable para cualquier empresa."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-3xl font-serif font-bold text-gray-900 mb-4">Contáctenos</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    ¿Tiene alguna pregunta o necesita asesoría legal? Estamos aquí para ayudarle. 
+                    Contáctenos para programar una consulta sin compromiso.
+                </p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <div class="bg-gray-50 p-8 rounded-xl h-full">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Información de Contacto</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex">
+                                <div class="mr-4 text-primary-600 mt-1">
+                                    <i class="fas fa-map-marker-alt text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">Dirección</h4>
+                                    <p class="text-gray-600">Av. Libertad 456, Oficina 302<br>
+                                    Viña del Mar, Región de Valparaíso, Chile</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="mr-4 text-primary-600 mt-1">
+                                    <i class="fas fa-phone-alt text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">Teléfono</h4>
+                                    <p class="text-gray-600">+56 9 1234 5678</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="mr-4 text-primary-600 mt-1">
+                                    <i class="fas fa-envelope text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">Correo Electrónico</h4>
+                                    <p class="text-gray-600">contacto@hlarrereabogada.cl</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="mr-4 text-primary-600 mt-1">
+                                    <i class="fas fa-clock text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1">Horario de Atención</h4>
+                                    <p class="text-gray-600">Lunes a Viernes: 9:00 AM - 6:00 PM<br>
+                                    Sábados con cita previa</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-10">
+                            <h4 class="font-bold text-lg mb-4">Síganos en Redes Sociales</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-primary-100 flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Envíe un Mensaje</h3>
+                        <form>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block text-gray-700 mb-2">Nombre Completo</label>
+                                    <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-gray-700 mb-2">Correo Electrónico</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="phone" class="block text-gray-700 mb-2">Teléfono</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="service" class="block text-gray-700 mb-2">Servicio de Interés</label>
+                                <select id="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                                    <option>Seleccione un servicio</option>
+                                    <option>Derecho Civil</option>
+                                    <option>Derecho Comercial</option>
+                                    <option>Servicios Notariales</option>
+                                    <option>Litigios Civiles</option>
+                                    <option>Mediación y Arbitraje</option>
+                                    <option>Asesoría Legal Corporativa</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 mb-2">Mensaje</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary bg-primary-600 hover:bg-primary-700 text-white font-medium py-3 px-8 rounded-lg w-full">
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="bg-primary-700 text-white p-2 rounded-lg mr-3">
+                            <i class="fas fa-balance-scale text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-serif font-bold">Henriette Larrère</h3>
+                            <p class="text-sm text-gray-400">Abogada Civil y Comercial</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Comprometida con la excelencia legal y el servicio personalizado para cada cliente.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Servicios</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Derecho Civil</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Derecho Comercial</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Servicios Notariales</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Litigios Civiles</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Mediación y Arbitraje</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Enlaces Rápidos</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white transition-colors">Inicio</a></li>
+                        <li><a href="#servicios" class="text-gray-400 hover:text-white transition-colors">Servicios</a></li>
+                        <li><a href="#experiencia" class="text-gray-400 hover:text-white transition-colors">Experiencia</a></li>
+                        <li><a href="#testimonios" class="text-gray-400 hover:text-white transition-colors">Testimonios</a></li>
+                        <li><a href="#contacto" class="text-gray-400 hover:text-white transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Horario de Atención</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between">
+                            <span>Lunes - Viernes</span>
+                            <span>9:00 AM - 6:00 PM</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Sábados</span>
+                            <span>Con cita previa</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Domingos</span>
+                            <span>Cerrado</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2023 Lic. María Elena González. Todos los derechos reservados.</p>
+                <p class="mt-2">Diseñado con profesionalismo y dedicación para brindar el mejor servicio legal.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-primary-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.add('opacity-0', 'invisible');
+                backToTopButton.classList.remove('opacity-100', 'visible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
